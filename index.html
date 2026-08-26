@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#10152d" />
+  <title>Kuku's Magical Raksha Bandhan</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&family=Sacramento&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="scene" aria-hidden="true">
+    <div class="stars stars-a"></div><div class="stars stars-b"></div>
+    <div class="moon"><span></span></div><div class="cloud cloud-one"></div><div class="cloud cloud-two"></div>
+    <div class="particles"></div><div class="petals"></div><div class="shooting-star"></div>
+  </div>
+  <div class="grain"></div>
+  <button class="music-toggle" id="musicToggle" type="button" aria-label="Turn music on or off"><span>♪</span><b>sound off</b></button>
+  <main id="journey">
+    <section class="screen active" id="opening" data-step="0">
+      <div class="opening-rakhi" aria-hidden="true"><span class="rakhi-thread"></span><span class="rakhi-bead">✦</span><span class="rakhi-flower">✺</span></div>
+      <p class="eyebrow reveal">A little world made just for you</p>
+      <h1 class="hero-title reveal delay-1">Hey <em id="nameOpening">Kuku</em>... <span>👀❤️</span></h1>
+      <p class="intro-copy reveal delay-2">Aaj tumhare liye kuch bahut special hai... 🎁<br><small>Lekin ek-ek surprise unlock karna padega 😌✨</small></p>
+      <button class="glow-button reveal delay-3" id="openSurprise">✨ Tap to open your surprise ✨</button>
+      <p class="tiny-note reveal delay-4">Use headphones · your journey awaits</p>
+    </section>
+
+    <section class="screen" id="intro" data-step="1">
+      <div class="section-mark">01 <span>the beginning</span></div>
+      <div class="big-rakhi" aria-hidden="true"><span>✺</span><i></i><b>♡</b></div>
+      <p class="eyebrow">For my favourite person</p><h2>Happy Raksha Bandhan,<br><em class="name">Kuku</em> <span>❤️🎀</span></h2>
+      <div class="pause-copy"><p>Aaj sirf wish nahi hai...</p><p>Aaj tumhe ek chhoti si journey par jaana hai 😌❤️</p><p>Ready ho, <span class="name">Kuku</span>? 👀</p></div>
+      <button class="outline-button next-btn">❤️ Yes, let's go <span>→</span></button>
+    </section>
+
+    <section class="screen" id="letter" data-step="2">
+      <div class="section-mark">02 <span>a note from me</span></div><p class="eyebrow">Surprise #1</p><h2>Kuku ke liye<br><em>ek message...</em> 💌</h2>
+      <button class="envelope" id="openLetter" aria-label="Open the letter"><span class="envelope-flap"></span><span class="seal">♥</span><span class="envelope-rakhi">✺</span></button>
+      <p class="hint" id="letterHint">✉ Tap to open</p>
+      <article class="letter-card" id="letterCard"><p class="handwriting">Mere Pyare Kuku ❤️</p><div id="letterText"></div><strong id="letterEnd">Tu hamesha mera bhai rahega... ❤️<br><small>Aur main hamesha tujhe tang karti rahungi 😂❤️</small></strong><p class="signature">Happy Raksha Bandhan,<br>Mere Pyare Kuku 🎀🧿❤️</p></article>
+      <button class="text-button locked-next" id="toGallery">✨ Tap for the next surprise <span>→</span></button>
+    </section>
+
+    <section class="screen" id="gallery" data-step="3">
+      <div class="section-mark">03 <span>kept close</span></div><div class="lock-panel" id="galleryLock"><span class="lock-icon">🔒</span><p class="eyebrow">Surprise #2</p><h2>Yahan kuch yaadein<br><em>chhupi hain...</em> 📸❤️</h2><button class="glow-button" id="unlockGallery">🔓 Unlock memories</button></div>
+      <div class="gallery-content hidden"><p class="eyebrow">Somewhere in time</p><h2>Humari Yaadein <span>📸❤️</span></h2><p class="subcopy">Some memories that I will always keep close to my heart...</p><div class="gallery-grid" id="galleryGrid"></div><button class="outline-button next-btn" id="toVideo">But wait... there is more <span>→</span></button></div>
+    </section>
+
+    <section class="screen" id="video" data-step="4"><div class="section-mark">04 <span>in motion</span></div><div class="video-lock" id="videoLock"><span class="film-icon">🎬</span><p class="eyebrow">But wait...</p><h2>Kuch memories sirf<br>photos mein capture nahi hoti... ❤️</h2><button class="glow-button" id="watchVideos">▶ Tap to watch</button></div><div class="video-content hidden"><p class="eyebrow">Little moving pictures</p><h2>Our Little Moments <span>🎥❤️</span></h2><div class="video-grid" id="videoGrid"></div><button class="outline-button next-btn" id="toQuiz">Now, a tiny test <span>→</span></button></div></section>
+
+    <section class="screen" id="quiz" data-step="5"><div class="section-mark">05 <span>be honest</span></div><p class="eyebrow">Surprise #4</p><h2>Kuku, let's test<br>your memory 😂👀</h2><div class="quiz-card"><span class="question-count" id="questionCount">QUESTION 1 / 3</span><h3 id="questionText"></h3><div class="answers" id="answers"></div><p class="quiz-result" id="quizResult"></p></div></section>
+
+    <section class="screen" id="gifts" data-step="6"><div class="section-mark">06 <span>unwrap slowly</span></div><p class="eyebrow">Surprise #5</p><h2>Abhi surprise<br>khatam nahi hua 😌🎁</h2><p class="subcopy">Ek-ek karke gifts kholo...</p><div class="gift-grid" id="giftGrid"></div><button class="outline-button next-btn hidden" id="toEmotional">I think I am ready <span>→</span></button></section>
+
+    <section class="screen quiet-screen" id="emotional" data-step="7"><div class="section-mark">07 <span>just us</span></div><div class="emotion-lines" id="emotionLines"></div><button class="glow-button hidden" id="toRakhi">🎀 Tie the rakhi</button></section>
+
+    <section class="screen ceremony" id="rakhi" data-step="8"><div class="section-mark">08 <span>a promise</span></div><p class="eyebrow">One last little ritual</p><h2><span class="name">Kuku</span>, ek kaam karna padega 😌</h2><p class="subcopy">Rakhi tie karo...</p><div class="wrist-scene"><div class="wrist"></div><button class="floating-rakhi" id="tieRakhi">🎀<span>TAP THE RAKHI</span></button><div class="celebrate-sparkles">✦　✧　✦</div></div><div class="tied-message hidden" id="tiedMessage"><h2>🧿 Raksha Bandhan Mubarak,<br><span class="name">Kuku</span> ❤️🎀</h2><p>May you always be happy, successful and surrounded by people who love you. ❤️</p><button class="outline-button" id="toFinal">There is one last thing <span>→</span></button></div></section>
+
+    <section class="screen final-gate" id="finalGate" data-step="9"><p class="eyebrow">The final chapter</p><h2>One last thing,<br><em class="name">Kuku</em>...</h2><p class="subcopy">This one is special. 🥹❤️</p><button class="glow-button" id="openFinal">❤️ Open final surprise ❤️</button></section>
+    <section class="screen finale" id="finale" data-step="10"><div class="final-photos" id="finalPhotos"></div><div class="finale-copy"><p class="eyebrow">For all the tomorrows</p><h1>❤️🎀 Happy Raksha Bandhan,<br><em>mere pyare Kuku</em> 🎀❤️</h1><div class="final-lines"><p>Thank you for being a part of my life.</p><p>Thank you for all the memories.</p><p>Thank you for all the laughter.</p><p>Thank you for simply being you.</p><p class="spaced">Kuku... ❤️</p><p>Life chahe kitni bhi change ho jaye...<br>Hum bade ho jayein...<br>Busy ho jayein...<br>Ya duniya ke kisi bhi kone mein chale jayein...</p><h2>❤️ Tu hamesha mera bhai rahega.</h2><h3>😂 Aur main hamesha tujhe tang karti rahungi.</h3><h2>I LOVE YOU, KUKU ❤️🧿</h2></div><div class="final-card"><b>Happy Raksha Bandhan,<br>Mere Pyare Bhai 🎀✨</b><span>Stay happy. Stay crazy. Stay annoying. 😂❤️</span></div><button class="glow-button" id="relive">🔄 Relive the memories</button></div><div class="fireworks"></div></section>
+  </main>
+  <div class="modal hidden" id="mediaModal"><button class="modal-close" id="closeModal">×</button><div id="modalContent"></div></div><div class="toast" id="toast"></div>
+  <audio id="music" loop preload="none"></audio>
+  <script src="config/settings.js"></script><script src="config/memories.js"></script><script src="config/videos.js"></script><script src="config/surprises.js"></script><script src="app.js"></script>
+</body>
+</html>
